@@ -57,7 +57,7 @@ Manual testing checklist (mark after you test):
 - Mobile layout at 320px width
 
 ## Live demo
-Link: [https://drive.google.com/file/d/1GouM3rntSYD3U2MEUx4rwaaZ9G0nH0qD/view?usp=sharing] and
+Link: [https://drive.google.com/file/d/1GouM3rntSYD3U2MEUx4rwaaZ9G0nH0qD/view?usp=sharing] and [https://drive.google.com/file/d/10Yio1zNe1nad0cDgqLEvumKcA9eyjxwp/view?usp=sharing]
 
 ## GitHub repository
 Link: https://github.com/Bhumanb/money-wise
